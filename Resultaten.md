@@ -8,3 +8,11 @@ Response Time: 3 min 6 sec
 
 Kilobytes: 9200 KB
 
+
+## Static Side Generation
+
+![afbeelding](https://user-images.githubusercontent.com/26089533/207038740-626736c7-72e3-4ec3-aec7-885e429eb0f8.png)
+
+Response Time: 2 min 36 sec
+
+Kilobytes: 8800 KB
