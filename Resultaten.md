@@ -1,1 +1,6 @@
-.
+Hieronder vind je de resultaten van het verschil in netwerkgebruik tussen Server Side Rendering en Static Side Generation bij het laden van de homepagina van de Ilojo Bar website. Bij beide tests heb ik de throttle op `slow 3G` gezet.
+
+## Server Side Rendering
+
+![afbeelding](https://user-images.githubusercontent.com/26089533/207021388-7205c7a6-559d-4a68-ab95-b74ac323cb9e.png)
+
