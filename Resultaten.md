@@ -5,5 +5,6 @@ Hieronder vind je de resultaten van het verschil in netwerkgebruik tussen Server
 ![afbeelding](https://user-images.githubusercontent.com/26089533/207021388-7205c7a6-559d-4a68-ab95-b74ac323cb9e.png)
 
 Response Time: 3 min 6 sec
+
 Kilobytes: 9200 KB
 
