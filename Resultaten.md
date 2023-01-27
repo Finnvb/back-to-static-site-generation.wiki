@@ -27,4 +27,4 @@ Response Time: 1 min
 
 Kilobytes: 4200 KB
 
-![afbeelding](https://user-images.githubusercontent.com/26089533/215187350-8fdcba04-5967-40f8-be49-69fb52d64963.png)
+![afbeelding](https://user-images.githubusercontent.com/26089533/215188719-15fdbe56-ec20-43f6-90f9-2cb41b97f68d.png)
