@@ -1,3 +1,7 @@
+SSR en SSG zijn twee manieren om de bestanden van je webpagina te genereren. Ze zijn ontstaan door de opkomst van SPAs (Single Page Applications). In de begindagen zorgden SPAs voor trage websites en usability issues. Om dit probleem op te lossen is SSR en SSG bedacht. 
+
+Het grootste verschil tussen SSR en SSG is dat met SSR de HTML tijdens `runtime` wordt gegenereerd en met SSG wordt de HTML gegenereerd tijdens de `build time`. Websites die gebruik maken van SSG zijn extreem snel omdat de content al wordt aangeboden voordat je een request maakt. Aan de andere kant moet de website elke keer dat er een wijziging wordt aangebracht, opnieuw worden opgebouwd en opnieuw worden geladen. Ook zijn SSG websites minder interactief dan websites die gebruik maken van SSR. Een aantal voordelen die zowel SSR en SSG hebben zijn: SEO, usability en performance. En dit zorgt vervolgens weer voor meer verkeer naar je website.
+
 Hieronder vind je de resultaten van het verschil in netwerkgebruik tussen Server Side Rendering en Static Side Generation bij het laden van de homepagina van de Ilojo Bar website. Bij beide tests heb ik de throttle op `slow 3G` gezet om een trage internetverbinding na te bootsen.
 
 ## Server Side Rendering
