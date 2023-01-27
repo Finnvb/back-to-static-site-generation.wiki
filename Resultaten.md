@@ -20,3 +20,11 @@ Kilobytes: 9200 KB
 Response Time: 2 min 36 sec
 
 Kilobytes: 8800 KB
+
+## Static Side Generation (background-img compressed)
+
+Response Time: 1 min
+
+Kilobytes: 4200 KB
+
+![afbeelding](https://user-images.githubusercontent.com/26089533/215187350-8fdcba04-5967-40f8-be49-69fb52d64963.png)
